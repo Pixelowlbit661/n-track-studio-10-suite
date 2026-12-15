@@ -71,3 +71,4 @@ Yes. Freeze rendering writes a flattened audio clip to a new slot on the track a
 Windows and the Windows logo are trademarks of Microsoft Corporation. VST is a trademark of Steinberg Media Technologies GmbH. N Track Studio 10 Suite is a product of its respective developer and publisher, and all other trademarks remain the property of their owners.
 
 <!-- m:c801b45621 -->
+
